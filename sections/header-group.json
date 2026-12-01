@@ -86,7 +86,7 @@
         "bubble_text_color": "",
         "enable_transparent_header_home": true,
         "home_inverse_logo": false,
-        "text_color_transparent_home": "{{ settings.color_palette.background }}",
+        "text_color_transparent_home": "{{ settings.color_palette.foreground }}",
         "enable_transparent_header_product": false,
         "product_inverse_logo": false,
         "text_color_transparent_product": "",
@@ -133,6 +133,7 @@
         "tray_title": "Menu",
         "tray_menu": "",
         "customer_account_menu": "customer-account-main-menu",
+        "cart_icon_action": "page",
         "search_placeholder": "Search",
         "popular_label": "Suggested searches",
         "popular_searches": "Dog coats\nDog treats\nDog toys\nPuppy essentials\nCat toys",
@@ -150,10 +151,44 @@
         "panel_background_color": "{{ settings.color_palette.background }}",
         "panel_text_color": "{{ settings.color_palette.color1 }}"
       }
+    },
+    "header_announcements_xQj4ye": {
+      "type": "header-announcements",
+      "blocks": {
+        "announcement_AEpNNH": {
+          "type": "_announcement",
+          "settings": {
+            "text": "Shop our latest arrivals!",
+            "link": "",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "weight": "",
+            "letter_spacing": "normal",
+            "case": "none",
+            "text_color": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "announcement_AEpNNH"
+      ],
+      "disabled": true,
+      "name": "t:names.announcement_bar",
+      "settings": {
+        "speed": 5,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "divider_width": 0,
+        "divider_color": "",
+        "padding-block-start": 15,
+        "padding-block-end": 15
+      }
     }
   },
   "order": [
     "header_section",
-    "header_editorial_PEbGEX"
+    "header_editorial_PEbGEX",
+    "header_announcements_xQj4ye"
   ]
 }
