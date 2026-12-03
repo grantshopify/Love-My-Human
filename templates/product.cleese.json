@@ -532,6 +532,7 @@
               "blocks": {
                 "row_care": {
                   "type": "_lmh-feature-row",
+                  "disabled": true,
                   "settings": {
                     "title": "Care",
                     "content": "<p>Look after it and it will look after your dog for years to come.</p><ul><li>Follow the care label on the product</li><li>Brush off hair and dirt regularly</li><li>Spot clean marks with a damp cloth and mild soap</li><li>Wash removable covers on a gentle cycle and air dry</li><li>Keep away from direct heat and strong sunlight</li></ul>",
