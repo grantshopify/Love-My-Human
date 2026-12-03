@@ -618,6 +618,21 @@
         "padding-block-end": 0
       }
     },
+    "divider_jfPXnh": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "background_color": "",
+        "divider_color": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 30
+      }
+    },
     "product_details_editorial": {
       "type": "product-details-editorial",
       "blocks": {
@@ -690,6 +705,7 @@
         "h2",
         "h3"
       ],
+      "disabled": true,
       "settings": {
         "product": "",
         "heading": "",
@@ -1178,6 +1194,7 @@
   "order": [
     "breadcrumbs",
     "main",
+    "divider_jfPXnh",
     "product_details_editorial",
     "media_with_content_w7mz9J",
     "press_logos",
