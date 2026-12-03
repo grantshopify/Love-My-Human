@@ -511,6 +511,7 @@
             },
             "lmh_reviews": {
               "type": "lmh-review-summary",
+              "disabled": true,
               "settings": {
                 "source": "reviewsio",
                 "reviewsio_store": "lovemyhuman.co.uk",
