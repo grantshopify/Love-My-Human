@@ -969,6 +969,7 @@
     },
     "customer_reviews": {
       "type": "reviews-editorial",
+      "disabled": true,
       "settings": {
         "reviewsio_store": "lovemyhuman.co.uk",
         "eyebrow": "Reviews",
