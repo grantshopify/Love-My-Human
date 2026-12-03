@@ -1027,6 +1027,7 @@
         "l9",
         "l10"
       ],
+      "disabled": true,
       "settings": {
         "eyebrow": "",
         "heading": "Featured in the press",
@@ -1119,6 +1120,7 @@
         "i5",
         "i6"
       ],
+      "disabled": true,
       "settings": {
         "eyebrow": "",
         "heading": "As seen on TV",
