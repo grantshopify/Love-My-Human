@@ -56,7 +56,7 @@
             "thumbnail_radius": 12,
             "aspect_ratio": "adapt",
             "constrain_to_viewport": true,
-            "media_fit": "cover",
+            "media_fit": "contain",
             "desktop_photo_space": 0,
             "media_radius": 16,
             "extend_media": false,
