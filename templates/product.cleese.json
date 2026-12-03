@@ -1,0 +1,999 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "lmh-breadcrumbs",
+      "settings": {
+        "menu": "main-menu",
+        "padding_top": 16,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "product-information",
+      "blocks": {
+        "disclosures_mbYemM": {
+          "type": "disclosures",
+          "name": "t:names.disclosures",
+          "settings": {
+            "heading": "Disclosures",
+            "heading_preset": "h5",
+            "open_by_default": false,
+            "icon": "caret",
+            "disclosure_heading_preset": "paragraph",
+            "text_color": "",
+            "dividers": true,
+            "divider_color": "",
+            "padding-block-start": 26,
+            "padding-block-end": 26,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "media-gallery": {
+          "type": "_product-media-gallery",
+          "static": true,
+          "settings": {
+            "media_presentation": "carousel",
+            "media_columns": "two",
+            "image_gap": 8,
+            "large_first_image": true,
+            "icons_style": "chevron",
+            "lmh_mobile_arrows": true,
+            "slideshow_controls_style": "thumbnails",
+            "slideshow_mobile_controls_style": "thumbnails",
+            "thumbnail_position": "bottom",
+            "thumbnail_width": 72,
+            "thumbnail_radius": 12,
+            "aspect_ratio": "1",
+            "constrain_to_viewport": true,
+            "media_fit": "cover",
+            "desktop_photo_space": 0,
+            "media_radius": 16,
+            "extend_media": false,
+            "zoom": true,
+            "video_loop": false,
+            "hide_variants": false,
+            "show_sale_badge": true,
+            "sale_badge_text": "Sale",
+            "watch_video": "none",
+            "watch_video_url": "https://www.lovemyhuman.co.uk/cdn/shop/videos/c/vp/a5f74f01a9ca4222a1e685ea0e4ed642/a5f74f01a9ca4222a1e685ea0e4ed642.HD-1080p-7.2Mbps-49327868.mp4",
+            "watch_video_label": "Watch video",
+            "padding-block-start": 12,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "product-details": {
+          "type": "_product-details",
+          "static": true,
+          "settings": {
+            "width": "custom",
+            "custom_width": 90,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "details_position": "flex-start",
+            "gap": 20,
+            "sticky_details_desktop": true,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 16,
+            "padding-block-end": 36,
+            "padding-inline-start": 12,
+            "padding-inline-end": 12
+          },
+          "blocks": {
+            "lmh_meta": {
+              "type": "lmh-product-meta",
+              "settings": {
+                "show_vendor": true,
+                "text": "",
+                "link_vendor": true,
+                "show_share": false,
+                "share_facebook": true,
+                "share_x": true,
+                "share_pinterest": true,
+                "share_copy": true,
+                "accent_color": "{{ settings.color_palette.foreground }}"
+              },
+              "blocks": {}
+            },
+            "text_tefwj7": {
+              "type": "text",
+              "name": "t:names.title",
+              "settings": {
+                "text": "<h1>{{ closest.product.title }}</h1>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "{{ settings.color_palette.foreground }}",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "lmh_price_row": {
+              "type": "group",
+              "name": "Price and stock",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment": "space-between",
+                "vertical_alignment": "flex-start",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "background_media": "none",
+                "background_color": "",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "lmh_price_stack": {
+                  "type": "group",
+                  "name": "Price and reviews",
+                  "settings": {
+                    "content_direction": "column",
+                    "vertical_on_mobile": true,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "align_baseline": false,
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "flex-start",
+                    "gap": 6,
+                    "width": "fit-content",
+                    "custom_width": 100,
+                    "width_mobile": "fit-content",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "custom_height": 100,
+                    "background_media": "none",
+                    "background_color": "",
+                    "video_position": "cover",
+                    "background_image_position": "cover",
+                    "toggle_overlay": false,
+                    "overlay_color": "#00000026",
+                    "overlay_style": "solid",
+                    "gradient_direction": "to top",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_color": "",
+                    "border_radius": 0,
+                    "link": "",
+                    "open_in_new_tab": false,
+                    "placeholder": "",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "price_a7krng": {
+                      "type": "price",
+                      "settings": {
+                        "show_sale_price_first": true,
+                        "show_installments": false,
+                        "show_tax_info": false,
+                        "type_preset": "h4",
+                        "width": "fit-content",
+                        "alignment": "left",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "text_color": "{{ settings.color_palette.foreground }}",
+                        "padding-block-start": 4,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    },
+                    "lmh_price_note": {
+                      "type": "text",
+                      "name": "t:names.title",
+                      "settings": {
+                        "text": "<p>Incl. VAT, excl. <a href=\"/policies/shipping-policy\" title=\"Shipping policy\">delivery</a>. UK delivery in 1–3 working days</p>",
+                        "width": "fit-content",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "paragraph",
+                        "font": "var(--font-body--family)",
+                        "font_size": "0.75rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "{{ settings.color_palette.foreground }}",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "price_a7krng",
+                    "lmh_price_note"
+                  ]
+                },
+                "lmh_availability": {
+                  "type": "lmh-availability",
+                  "disabled": true,
+                  "settings": {
+                    "show_stock": true,
+                    "in_stock_text": "In stock",
+                    "low_stock_threshold": 5,
+                    "low_stock_text": "Only [count] left",
+                    "backorder_text": "Made to order",
+                    "sold_out_text": "Sold out",
+                    "show_personalise": false,
+                    "personalise_label": "Personalise me",
+                    "personalise_intro": "Make it theirs. We'll add these details to your order.",
+                    "open_personalise": false,
+                    "accent_color": "{{ settings.color_palette.foreground }}"
+                  },
+                  "blocks": {
+                    "dog_name": {
+                      "type": "product-custom-property",
+                      "settings": {
+                        "property_heading": "What's your dog's name?",
+                        "property_description": "",
+                        "property_key": "Dog's name",
+                        "input_type": "text",
+                        "max_length": 30,
+                        "checkbox_label": "Include gift wrapping",
+                        "required": false,
+                        "placeholder": "e.g. Biscuit",
+                        "placeholder_textarea": "Enter your special instructions",
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    },
+                    "allergies": {
+                      "type": "product-custom-property",
+                      "settings": {
+                        "property_heading": "Does your dog have any allergies?",
+                        "property_description": "",
+                        "property_key": "Allergies",
+                        "input_type": "text",
+                        "max_length": 100,
+                        "checkbox_label": "Include gift wrapping",
+                        "required": false,
+                        "placeholder": "e.g. chicken, wheat",
+                        "placeholder_textarea": "Enter your special instructions",
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "dog_name",
+                    "allergies"
+                  ]
+                }
+              },
+              "block_order": [
+                "lmh_price_stack",
+                "lmh_availability"
+              ]
+            },
+            "lmh_colours": {
+              "type": "lmh-colour-swatches",
+              "settings": {
+                "label": "Colour"
+              },
+              "blocks": {}
+            },
+            "variant_picker_R3rGDr": {
+              "type": "variant-picker",
+              "settings": {
+                "variant_style": "buttons",
+                "show_swatches": true,
+                "fallback_swatches": "Pumpkin Velvet: #D9682B\nBlush Pink: #E8B4B8\nTeal: #2B7A8C\nOlive: #8A8A3C\nMustard: #E3A82B\nDove Grey: #B9B4AE",
+                "lmh_compact": true,
+                "option_label_text_color": "",
+                "variant_style_class": "default",
+                "custom_variant_background": "{{ settings.color_palette.background }}",
+                "custom_variant_text": "{{ settings.color_palette.foreground }}",
+                "custom_variant_border": "{{ settings.color_palette.foreground }}",
+                "selected_variant_style_class": "default",
+                "custom_selected_variant_background": "{{ settings.color_palette.foreground }}",
+                "custom_selected_variant_text": "{{ settings.color_palette.background }}",
+                "custom_selected_variant_border": "{{ settings.color_palette.foreground }}",
+                "alignment": "left",
+                "padding-block-start": 12,
+                "padding-block-end": 24,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "lmh_benefits": {
+              "type": "lmh-benefits",
+              "disabled": true,
+              "settings": {
+                "columns": 2,
+                "accent_color": "{{ settings.color_palette.foreground }}"
+              },
+              "blocks": {
+                "b1": {
+                  "type": "_lmh-benefit",
+                  "settings": {
+                    "icon": "paw",
+                    "text": "Loved by dogs"
+                  },
+                  "blocks": {}
+                },
+                "b2": {
+                  "type": "_lmh-benefit",
+                  "settings": {
+                    "icon": "home",
+                    "text": "Chosen in Chelsea"
+                  },
+                  "blocks": {}
+                },
+                "b3": {
+                  "type": "_lmh-benefit",
+                  "settings": {
+                    "icon": "truck",
+                    "text": "Fast UK delivery"
+                  },
+                  "blocks": {}
+                },
+                "b4": {
+                  "type": "_lmh-benefit",
+                  "settings": {
+                    "icon": "returns",
+                    "text": "14-day returns"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "b1",
+                "b2",
+                "b3",
+                "b4"
+              ]
+            },
+            "lmh_size_guide": {
+              "type": "lmh-size-guide",
+              "settings": {
+                "label": "Size Chart"
+              },
+              "blocks": {}
+            },
+            "buy_buttons_eYQEYi": {
+              "type": "buy-buttons",
+              "settings": {
+                "stacking": false,
+                "text_color": "",
+                "show_pickup_availability": false,
+                "gift_card_form": true,
+                "recipient_button_style": "default",
+                "recipient_button_background": "{{ settings.color_palette.background }}",
+                "recipient_button_text": "{{ settings.color_palette.foreground }}",
+                "recipient_button_border": "{{ settings.color_palette.foreground }}",
+                "selected_recipient_button_style": "default",
+                "selected_recipient_button_background": "{{ settings.color_palette.foreground }}",
+                "selected_recipient_button_text": "{{ settings.color_palette.background }}",
+                "selected_recipient_button_border": "{{ settings.color_palette.foreground }}",
+                "input_style": "default",
+                "input_background_color": "{{ settings.color_palette.background }}",
+                "input_text_color": "{{ settings.color_palette.foreground }}",
+                "input_border_color": "{{ settings.color_palette.foreground }}",
+                "border_width": 1,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "quantity": {
+                  "type": "quantity",
+                  "disabled": true,
+                  "static": true,
+                  "settings": {
+                    "input_style": "default",
+                    "input_background_color": "{{ settings.color_palette.background }}",
+                    "input_text_color": "{{ settings.color_palette.foreground }}",
+                    "input_border_color": "{{ settings.color_palette.foreground }}",
+                    "border_width": 1,
+                    "border_radius": 0
+                  },
+                  "blocks": {}
+                },
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "static": true,
+                  "settings": {
+                    "show_icon": false,
+                    "text_size": 18,
+                    "bold_text": true,
+                    "style_class": "button-custom",
+                    "custom_button_background": "{{ settings.color_palette.foreground }}",
+                    "custom_button_text": "{{ settings.color_palette.background }}",
+                    "custom_button_border": "{{ settings.color_palette.background }}"
+                  },
+                  "blocks": {}
+                },
+                "accelerated-checkout": {
+                  "type": "accelerated-checkout",
+                  "disabled": true,
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": []
+            },
+            "lmh_delivery": {
+              "type": "lmh-delivery-countdown",
+              "disabled": true,
+              "settings": {
+                "message": "Want it by [day]? Order within [time] & select Next Day Delivery",
+                "cutoff_hour": 14,
+                "delivery_days": 1,
+                "saturday_delivery": false,
+                "boxed": false,
+                "fallback": "Order today for fast UK delivery",
+                "accent_color": "{{ settings.color_palette.foreground }}"
+              },
+              "blocks": {}
+            },
+            "lmh_reviews": {
+              "type": "lmh-review-summary",
+              "disabled": true,
+              "settings": {
+                "source": "reviewsio",
+                "reviewsio_store": "lovemyhuman.co.uk",
+                "star_style": "plain",
+                "empty_text": "Be the first to review",
+                "link": "",
+                "accent_color": "{{ settings.color_palette.foreground }}"
+              },
+              "blocks": {}
+            },
+            "lmh_features": {
+              "type": "lmh-features",
+              "settings": {
+                "heading": "Highlights / Features",
+                "content_source": "description",
+                "open_by_default": true
+              },
+              "blocks": {
+                "row_care": {
+                  "type": "_lmh-feature-row",
+                  "settings": {
+                    "title": "Care",
+                    "content": "<p>Look after it and it will look after your dog for years to come.</p><ul><li>Follow the care label on the product</li><li>Brush off hair and dirt regularly</li><li>Spot clean marks with a damp cloth and mild soap</li><li>Wash removable covers on a gentle cycle and air dry</li><li>Keep away from direct heat and strong sunlight</li></ul>",
+                    "page": "",
+                    "link_label": "",
+                    "link": "",
+                    "open": false
+                  },
+                  "blocks": {}
+                },
+                "row_delivery": {
+                  "type": "_lmh-feature-row",
+                  "settings": {
+                    "title": "Delivery & returns",
+                    "content": "<p><strong>UK delivery</strong></p><ul><li>Orders under £50: Royal Mail 1st Class, £3.50, 2–3 working days</li><li>Orders over £50: courier, £6, 1–2 working days</li><li>Free delivery on orders over £75</li></ul><p><strong>Europe</strong></p><p>Tracked and signed courier from £25. For larger items such as dog beds, email <a href=\"mailto:hello@lovemyhuman.co.uk\">hello@lovemyhuman.co.uk</a> and we will arrange the best way to send them.</p><p><strong>Returns</strong></p><p>Changed your mind? We are happy to refund or exchange non-perishable items within 14 days, as long as they are new, unused and in their original packaging. Personalised and special-order items cannot be returned. This does not affect your statutory rights.</p>",
+                    "page": "",
+                    "link_label": "",
+                    "link": "",
+                    "open": false
+                  },
+                  "blocks": {}
+                },
+                "row_gifting": {
+                  "type": "_lmh-feature-row",
+                  "settings": {
+                    "title": "Gifting",
+                    "content": "<p>Make it a gift worth remembering. Each order can be beautifully wrapped and accompanied by a handwritten-style message of your choice, then sent directly to the recipient. Elegant, effortless, and ready to impress.</p>",
+                    "page": "",
+                    "link_label": "",
+                    "link": "",
+                    "open": false
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "row_care",
+                "row_delivery",
+                "row_gifting"
+              ]
+            },
+            "lmh_top_style": {
+              "type": "lmh-top-style",
+              "settings": {
+                "title_size": 34,
+                "price_size": 20,
+                "lines": true,
+                "button_width": 60
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "lmh_meta",
+            "text_tefwj7",
+            "lmh_price_row",
+            "lmh_colours",
+            "variant_picker_R3rGDr",
+            "lmh_benefits",
+            "lmh_size_guide",
+            "buy_buttons_eYQEYi",
+            "lmh_delivery",
+            "lmh_reviews",
+            "lmh_features",
+            "lmh_top_style"
+          ]
+        }
+      },
+      "block_order": [
+        "disclosures_mbYemM"
+      ],
+      "settings": {
+        "content_width": "content-center-aligned",
+        "desktop_media_position": "left",
+        "equal_columns": true,
+        "limit_details_width": false,
+        "gap": 12,
+        "enable_sticky_add_to_cart": true,
+        "sticky_show_icon": true,
+        "sticky_button_background": "#ea5355",
+        "sticky_button_text": "#fcf7eb",
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 20,
+        "padding-block-end": 0
+      }
+    },
+    "product_details_editorial": {
+      "type": "product-details-editorial",
+      "blocks": {
+        "care": {
+          "type": "tab",
+          "settings": {
+            "icon": "paw",
+            "title": "Care",
+            "content": "<p>Look after it and it will look after your dog for years to come.</p><ul><li>Follow the care label on the product</li><li>Brush off hair and dirt regularly</li><li>Spot clean marks with a damp cloth and mild soap</li><li>Wash removable covers on a gentle cycle and air dry</li><li>Keep away from direct heat and strong sunlight</li></ul>",
+            "page": "",
+            "link_label": "",
+            "link": "",
+            "open": false
+          }
+        },
+        "delivery": {
+          "type": "tab",
+          "settings": {
+            "icon": "truck",
+            "title": "Delivery & returns",
+            "content": "<p><strong>UK delivery</strong></p><ul><li>Orders under £50: Royal Mail 1st Class, £3.50, 2–3 working days</li><li>Orders over £50: courier, £6, 1–2 working days</li><li>Free delivery on orders over £75</li></ul><p><strong>Europe</strong></p><p>Tracked and signed courier from £25. For larger items such as dog beds, email <a href=\"mailto:hello@lovemyhuman.co.uk\">hello@lovemyhuman.co.uk</a> and we will arrange the best way to send them.</p><p><strong>Returns</strong></p><p>Changed your mind? We are happy to refund or exchange non-perishable items within 14 days, as long as they are new, unused and in their original packaging. Personalised and special-order items cannot be returned. This does not affect your statutory rights.</p>",
+            "page": "",
+            "link_label": "",
+            "link": "",
+            "open": false
+          }
+        },
+        "gifting": {
+          "type": "tab",
+          "settings": {
+            "icon": "gift",
+            "title": "Gifting",
+            "content": "<p>Looking for something ready to give? Our XMAS Hamper is packed with treats and toys chosen by the team.</p><p>[Add your gift message and gift wrapping options here.]</p>",
+            "page": "",
+            "link_label": "",
+            "link": "",
+            "open": false
+          }
+        },
+        "h1": {
+          "type": "highlight",
+          "settings": {
+            "icon": "paw",
+            "title": "Chosen by Jenny",
+            "text": "Curated by our founder"
+          }
+        },
+        "h2": {
+          "type": "highlight",
+          "settings": {
+            "icon": "home",
+            "title": "Loved by our dogs",
+            "text": "At our London townhouse"
+          }
+        },
+        "h3": {
+          "type": "highlight",
+          "settings": {
+            "icon": "truck",
+            "title": "Fast UK delivery",
+            "text": "In 1–3 working days"
+          }
+        }
+      },
+      "block_order": [
+        "care",
+        "delivery",
+        "gifting",
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "settings": {
+        "product": "",
+        "heading": "",
+        "description_source": "custom",
+        "custom_description": "",
+        "details": "<p>Every piece in our edit is chosen by our founder Jenny and tried and tested by the dogs of our London townhouse, so it works as hard for your dog as it looks in your home.</p><p>Designed for pets. Loved by humans.</p><p>Not sure about the size or fit? Our team is happy to help you choose the right one for your dog.</p>",
+        "show_sku": false,
+        "sku_label": "Product reference:",
+        "contact_text": "",
+        "contact_link_label": "",
+        "contact_link": "",
+        "animate": true,
+        "single_open": false,
+        "title_size": 16,
+        "text_size": 14,
+        "color_style": "brand",
+        "background_color": "{{ settings.color_palette.background }}",
+        "heading_color": "{{ settings.color_palette.foreground }}",
+        "text_color": "{{ settings.color_palette.color1 }}",
+        "hide_tabs": true,
+        "tab_style": "simple",
+        "max_width": 1200,
+        "padding_top": 40,
+        "padding_bottom": 24
+      }
+    },
+    "press_logos": {
+      "type": "logo-list-editorial",
+      "blocks": {
+        "l1": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-chelsea-awards.png",
+            "name": "The Chelsea Awards",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "l2": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-evening-standard.png",
+            "name": "Evening Standard",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "l3": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-mandarin-oriental.png",
+            "name": "Mandarin Oriental",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "l4": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-the-times.png",
+            "name": "The Times",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "l5": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-the-guardian.png",
+            "name": "The Guardian",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "l6": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-livingetc.png",
+            "name": "Livingetc",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "l7": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-channel-4.png",
+            "name": "Channel 4",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "l8": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-financial-times.png",
+            "name": "Financial Times",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "l9": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-world-of-interiors.png",
+            "name": "The World of Interiors",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "l10": {
+          "type": "logo",
+          "settings": {
+            "theme_image": "lmh-press-sloane-square.png",
+            "name": "Sloane Square",
+            "link": "",
+            "new_tab": true
+          }
+        }
+      },
+      "block_order": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8",
+        "l9",
+        "l10"
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "Featured in the press",
+        "heading_size": 32,
+        "heading_rule": true,
+        "layout": "slider",
+        "per_page": 4,
+        "per_page_mobile": 2,
+        "columns_desktop": 5,
+        "columns_mobile": 2,
+        "logo_height": 56,
+        "logo_height_mobile": 36,
+        "logo_width": 130,
+        "mobile_marquee": true,
+        "marquee_speed": 70,
+        "animate": true,
+        "grayscale": true,
+        "max_width": 1200,
+        "color_style": "brand",
+        "background_color": "{{ settings.color_palette.background }}",
+        "heading_color": "{{ settings.color_palette.foreground }}",
+        "text_color": "{{ settings.color_palette.color1 }}",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "image_grid_tv": {
+      "type": "image-grid-editorial",
+      "blocks": {
+        "i1": {
+          "type": "image",
+          "settings": {
+            "theme_image": "lmh-tv-the-apprentice.jpg",
+            "title": "The Apprentice",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "i2": {
+          "type": "image",
+          "settings": {
+            "theme_image": "lmh-tv-love-your-weekend.jpg",
+            "title": "Love Your Weekend with Alan Titchmarsh",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "i3": {
+          "type": "image",
+          "settings": {
+            "theme_image": "lmh-tv-goodwoof.jpg",
+            "title": "Goodwoof",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "i4": {
+          "type": "image",
+          "settings": {
+            "theme_image": "lmh-tv-rob-and-romesh-vs.jpg",
+            "title": "Rob & Romesh vs",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "i5": {
+          "type": "image",
+          "settings": {
+            "theme_image": "lmh-tv-celebs-go-dating.jpg",
+            "title": "Celebs Go Dating",
+            "link": "",
+            "new_tab": true
+          }
+        },
+        "i6": {
+          "type": "image",
+          "settings": {
+            "theme_image": "lmh-tv-the-pet-show.jpg",
+            "title": "The Pet Show",
+            "link": "",
+            "new_tab": true
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "As seen on TV",
+        "text": "",
+        "heading_size": 32,
+        "heading_rule": true,
+        "caption_style": "overlay",
+        "link_label": "Watch the clip",
+        "animate": true,
+        "style": "card",
+        "onair_label": "Featured",
+        "columns_desktop": 3,
+        "mobile_layout": "grid_1",
+        "aspect_ratio": "tv",
+        "gap": 10,
+        "max_width": 1200,
+        "color_style": "brand",
+        "background_color": "{{ settings.color_palette.background }}",
+        "heading_color": "{{ settings.color_palette.foreground }}",
+        "text_color": "{{ settings.color_palette.color1 }}",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "editorial_video": {
+      "type": "editorial-video",
+      "settings": {
+        "eyebrow": "Our story",
+        "heading": "Made for pets. Loved by humans.",
+        "text": "<p>Designed by our founder Jenny at our London townhouse, for dogs and the humans who love them.</p>",
+        "button_label": "Discover our story",
+        "button_link": "shopify://pages/about-us",
+        "heading_uppercase": true,
+        "heading_size": 30,
+        "video_file": "https://www.lovemyhuman.co.uk/cdn/shop/videos/c/vp/a5f74f01a9ca4222a1e685ea0e4ed642/a5f74f01a9ca4222a1e685ea0e4ed642.HD-1080p-7.2Mbps-49327868.mp4",
+        "video_url": "",
+        "autoplay": true,
+        "loop": true,
+        "animate": true,
+        "show_controls": true,
+        "caption": "",
+        "aspect_ratio": "landscape",
+        "aspect_ratio_mobile": "portrait",
+        "full_width_mobile": true,
+        "max_width": 1200,
+        "color_style": "brand",
+        "background_color": "{{ settings.color_palette.background }}",
+        "heading_color": "{{ settings.color_palette.foreground }}",
+        "text_color": "{{ settings.color_palette.color1 }}",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "customer_reviews": {
+      "type": "reviews-editorial",
+      "disabled": true,
+      "settings": {
+        "reviewsio_store": "lovemyhuman.co.uk",
+        "eyebrow": "Reviews",
+        "heading": "What humans say",
+        "heading_size": 32,
+        "heading_rule": true,
+        "anchor": "reviews",
+        "animate": true,
+        "max_width": 1200,
+        "background_color": "{{ settings.color_palette.background }}",
+        "accent_color": "{{ settings.color_palette.foreground }}",
+        "text_color": "{{ settings.color_palette.color1 }}",
+        "padding_top": 32,
+        "padding_bottom": 56
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "main",
+    "product_details_editorial",
+    "press_logos",
+    "image_grid_tv",
+    "editorial_video",
+    "customer_reviews"
+  ]
+}
