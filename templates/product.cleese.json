@@ -620,6 +620,7 @@
     },
     "divider_jfPXnh": {
       "type": "divider",
+      "disabled": true,
       "name": "t:names.divider_section",
       "settings": {
         "background_color": "",
@@ -629,7 +630,7 @@
         "corner_radius": "square",
         "width_percent": 100,
         "alignment_horizontal": "center",
-        "padding-block-start": 16,
+        "padding-block-start": 100,
         "padding-block-end": 30
       }
     },
@@ -916,7 +917,7 @@
         "section_width": "full-width",
         "extend_media": true,
         "background_color": "",
-        "padding-block-start": 0,
+        "padding-block-start": 100,
         "padding-block-end": 0
       }
     },
