@@ -249,7 +249,7 @@
                       "type": "text",
                       "name": "t:names.title",
                       "settings": {
-                        "text": "<p>Incl. VAT, excl. <a href=\"/policies/shipping-policy\" title=\"Shipping policy\">delivery</a>. UK delivery in 1–3 working days</p>",
+                        "text": "<p>Incl. VAT. UK delivery in 1–3 working days</p>",
                         "width": "fit-content",
                         "max_width": "normal",
                         "alignment": "left",
