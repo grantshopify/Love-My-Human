@@ -372,7 +372,7 @@
         {%- if show_signature_image and s.logo_color != 'original' -%}
           {%- comment -%} Recoloured logo: the image is used as a mask filled with the chosen colour {%- endcomment -%}
           <span
-            class="xx aa footer-editorial__logo footer-editorial__logo--tinted footer-editorial__logo--{{ s.logo_color }}"
+            class="xx aa 33 footer-editorial__logo footer-editorial__logo--tinted footer-editorial__logo--{{ s.logo_color }}"
             role="img"
             aria-label="{{ shop.name | escape }}"
             style="--fe-logo-mask: url('{{ signature_logo | image_url: width: 600 }}'); aspect-ratio: {{ signature_logo.aspect_ratio }};"
