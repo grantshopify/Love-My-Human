@@ -11,47 +11,7 @@
   "sections": {
     "lmh_kings_road_banner": {
       "type": "lmh-mirror",
-      "settings": {
-        "layout": "banner",
-        "background": "#fcfbf8",
-        "text_color": "#222222",
-        "heading_color": "{{ settings.color_palette.color1 }}",
-        "align": "center",
-        "full_width": false,
-        "heading": "Christmas Gifts",
-        "heading_style": "title",
-        "card_align": "left",
-        "anchor": "",
-        "faq_style": "lines",
-        "text": "<p>Discover the collection</p>",
-        "button_label": "SHOP NOW",
-        "button_link": "shopify://collections/shop-all",
-        "button_label_2": "",
-        "button_style_2": "dashed",
-        "button_link_2": "",
-        "button_style": "filled",
-        "button_fill": "#e9545a",
-        "button_text": "#ffffff",
-        "box_background": "",
-        "image": "shopify://shop_images/banner-no-text.png",
-        "image_mobile": "shopify://shop_images/banner-no-text.png",
-        "whole_image": true,
-        "page_width": false,
-        "copy_top": 0,
-        "copy_position": "over",
-        "image_right": false,
-        "boxed": false,
-        "collage": "row",
-        "video": "shopify://files/videos/LMH About us vid (1).mp4",
-        "content_width": 1100,
-        "banner_height": 560,
-        "blog": "",
-        "show_pagination": false,
-        "post_limit": 4,
-        "columns": 2,
-        "padding_top": 52,
-        "padding_bottom": 52
-      }
+      "settings": {}
     },
     "hero_igzHdQ": {
       "type": "hero",
@@ -134,7 +94,6 @@
         "text_JYNiVP",
         "button_cpkJFy"
       ],
-      "disabled": true,
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "video",
@@ -171,74 +130,8 @@
     },
     "services_bento": {
       "type": "services-bento",
-      "blocks": {
-        "groom": {
-          "type": "service",
-          "settings": {
-            "image": "shopify://shop_images/Book_A_Dog_Groom.jpg",
-            "title": "Book a dog groom",
-            "chip": "",
-            "text": "",
-            "link": "shopify://pages/chelsea-pet-grooming-academy"
-          }
-        },
-        "daycare": {
-          "type": "service",
-          "settings": {
-            "image": "shopify://shop_images/Jenny_Matthews_at_the_LMH_Townhouse.webp",
-            "title": "Exclusive Dog Daycare",
-            "chip": "",
-            "text": "",
-            "link": "shopify://pages/dog-daycare"
-          }
-        },
-        "wholesale": {
-          "type": "service",
-          "settings": {
-            "image": "shopify://shop_images/lmh-dogs-improve-daily-wellbeing-main-header-french-bulldog-resting-cafe_8e8f090a-5b4e-4489-9513-2b12b09389a1.webp",
-            "title": "Dog-Welcoming Cafe",
-            "chip": "",
-            "text": "",
-            "link": "shopify://pages/townhouse-cafe-chelsea-dog-friendly-cafe-dog-menu-love-my-human"
-          }
-        },
-        "academy": {
-          "type": "service",
-          "settings": {
-            "image": "shopify://shop_images/lmh-how-to-become-dog-groomer-aoife-journey-main-header-grooming-academy-training_ebb4d686-9f0a-4132-9d95-5488fcef8bef.webp",
-            "title": "Join Our Grooming academy",
-            "chip": "",
-            "text": "",
-            "link": "shopify://pages/academy"
-          }
-        }
-      },
-      "block_order": [
-        "groom",
-        "daycare",
-        "wholesale",
-        "academy"
-      ],
       "name": "What we do",
-      "settings": {
-        "eyebrow": "Welcome To Love My Human",
-        "heading": "What we do",
-        "heading_size": 38,
-        "title_size": 32,
-        "link_label": "",
-        "link": "",
-        "animate": true,
-        "tile_height": 280,
-        "tile_height_mobile": 180,
-        "gap": 12,
-        "radius": 16,
-        "max_width": 1600,
-        "background_color": "#fcf7eb",
-        "accent_color": "",
-        "chip_color": "",
-        "padding_top": 56,
-        "padding_bottom": 56
-      }
+      "settings": {}
     },
     "featured_product_information_YJk93r": {
       "type": "featured-product-information",
@@ -544,75 +437,11 @@
     "collection_bubbles": {
       "type": "collection-bubbles",
       "name": "Shop by collection",
-      "settings": {
-        "collection_list": [
-          "dog-toys",
-          "dog-beds",
-          "dog-collars-leads",
-          "dog-treats",
-          "cat-toys",
-          "cat-treats",
-          "puppy-essentials"
-        ],
-        "eyebrow": "",
-        "heading": "Shop By Collection",
-        "heading_size": 38,
-        "show_count": false,
-        "link_label": "",
-        "link": "shopify://collections/all",
-        "animate": true,
-        "bubble_size": 180,
-        "bubble_size_mobile": 104,
-        "mobile_layout": "swipe",
-        "max_width": 1600,
-        "background_color": "#fcf7eb",
-        "accent_color": "",
-        "padding_top": 48,
-        "padding_bottom": 48
-      }
+      "settings": {}
     },
     "lmh_kings_road_inline": {
       "type": "lmh-mirror",
-      "settings": {
-        "layout": "banner",
-        "background": "#fcf7eb",
-        "text_color": "#e9545a",
-        "heading_color": "",
-        "align": "center",
-        "full_width": false,
-        "heading": "",
-        "heading_style": "section",
-        "card_align": "left",
-        "anchor": "",
-        "faq_style": "lines",
-        "text": "",
-        "button_label": "",
-        "button_link": "",
-        "button_label_2": "",
-        "button_style_2": "dashed",
-        "button_link_2": "",
-        "button_style": "dashed",
-        "button_fill": "",
-        "button_text": "",
-        "box_background": "",
-        "image": "shopify://shop_images/LMH-Kings-Road-banner.jpg",
-        "image_mobile": "shopify://shop_images/LMH-Kings-Road-banner-mobile.jpg",
-        "whole_image": true,
-        "page_width": true,
-        "copy_top": 0,
-        "copy_position": "below",
-        "image_right": false,
-        "boxed": false,
-        "collage": "row",
-        "content_width": 1600,
-        "banner_height": 560,
-        "blog": "",
-        "show_pagination": false,
-        "post_limit": 4,
-        "columns": 2,
-        "padding_top": 40,
-        "padding_bottom": 40
-      }
+      "settings": {}
     },
     "story_collage": {
       "type": "story-collage",
@@ -818,7 +647,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "t:names.products_carousel",
       "settings": {
         "collection": "dog-toys",
@@ -843,28 +671,7 @@
     "journal_calendar": {
       "type": "journal-calendar",
       "name": "News",
-      "settings": {
-        "blog": "news",
-        "post_limit": 3,
-        "eyebrow": "The journal",
-        "heading": "From the Townhouse",
-        "heading_size": 38,
-        "link_label": "All articles",
-        "show_date": true,
-        "show_excerpt": true,
-        "excerpt_words": 18,
-        "animate": true,
-        "columns_desktop": 3,
-        "mobile_layout": "swipe",
-        "radius": 14,
-        "max_width": 1600,
-        "background_color": "#fcf7eb",
-        "accent_color": "",
-        "date_text_color": "",
-        "text_color": "",
-        "padding_top": 56,
-        "padding_bottom": 56
-      }
+      "settings": {}
     }
   },
   "order": [
