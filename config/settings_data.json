@@ -126,6 +126,11 @@
           "anchor_to_reviews_widget": false,
           "show_empty_stars": false
         }
+      },
+      "10653092989201779468": {
+        "type": "shopify://apps/managed-markets/blocks/adaptive_pricing_banner/01a04a8f-9b00-7a7d-a048-ecae6789cdfc",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_palette": {
