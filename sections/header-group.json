@@ -20,9 +20,9 @@
             "text": "ORDER BY 18TH DECEMBER FOR CHRISTMAS DELIVERY",
             "link": "",
             "font": "var(--font-body--family)",
-            "font_size": "1.25rem",
+            "font_size": "1.125rem",
             "weight": "600",
-            "letter_spacing": "normal",
+            "letter_spacing": "loose",
             "case": "uppercase",
             "text_color": "{{ settings.color_palette.background }}"
           },
