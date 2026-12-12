@@ -11,6 +11,38 @@
   "type": "header",
   "name": "t:names.header",
   "sections": {
+    "header_announcements_xQj4ye": {
+      "type": "header-announcements",
+      "blocks": {
+        "announcement_AEpNNH": {
+          "type": "_announcement",
+          "settings": {
+            "text": "ORDER BY 18TH DECEMBER FOR CHRISTMAS DELIVERY",
+            "link": "",
+            "font": "var(--font-body--family)",
+            "font_size": "1.5rem",
+            "weight": "600",
+            "letter_spacing": "normal",
+            "case": "uppercase",
+            "text_color": "{{ settings.color_palette.background }}"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "announcement_AEpNNH"
+      ],
+      "name": "t:names.announcement_bar",
+      "settings": {
+        "speed": 5,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "divider_width": 0,
+        "divider_color": "",
+        "padding-block-start": 15,
+        "padding-block-end": 15
+      }
+    },
     "header_section": {
       "type": "header",
       "blocks": {
@@ -151,44 +183,11 @@
         "panel_background_color": "{{ settings.color_palette.background }}",
         "panel_text_color": "{{ settings.color_palette.color1 }}"
       }
-    },
-    "header_announcements_xQj4ye": {
-      "type": "header-announcements",
-      "blocks": {
-        "announcement_AEpNNH": {
-          "type": "_announcement",
-          "settings": {
-            "text": "Shop our latest arrivals!",
-            "link": "",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "weight": "",
-            "letter_spacing": "normal",
-            "case": "none",
-            "text_color": ""
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "announcement_AEpNNH"
-      ],
-      "disabled": true,
-      "name": "t:names.announcement_bar",
-      "settings": {
-        "speed": 5,
-        "section_width": "page-width",
-        "background_color": "{{ settings.color_palette.foreground }}",
-        "divider_width": 0,
-        "divider_color": "",
-        "padding-block-start": 15,
-        "padding-block-end": 15
-      }
     }
   },
   "order": [
+    "header_announcements_xQj4ye",
     "header_section",
-    "header_editorial_PEbGEX",
-    "header_announcements_xQj4ye"
+    "header_editorial_PEbGEX"
   ]
 }
