@@ -131,6 +131,11 @@
         "type": "shopify://apps/managed-markets/blocks/adaptive_pricing_banner/01a04a8f-9b00-7a7d-a048-ecae6789cdfc",
         "disabled": false,
         "settings": {}
+      },
+      "13671585012506488027": {
+        "type": "shopify://apps/super-simple-preorder/blocks/preorder/019cf465-7270-761a-afbb-46c0672ec386",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_palette": {
