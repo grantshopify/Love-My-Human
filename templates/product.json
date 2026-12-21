@@ -279,7 +279,6 @@
                 },
                 "lmh_availability": {
                   "type": "lmh-availability",
-                  "disabled": true,
                   "settings": {
                     "show_stock": true,
                     "in_stock_text": "In stock",
