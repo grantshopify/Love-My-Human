@@ -32,6 +32,7 @@
       "block_order": [
         "announcement_AEpNNH"
       ],
+      "disabled": true,
       "name": "t:names.announcement_bar",
       "settings": {
         "speed": 5,
